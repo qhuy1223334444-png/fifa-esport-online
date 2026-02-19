@@ -1,0 +1,19 @@
+body{
+background:#0b6623;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+canvas{
+background:#1e8f3e;
+border:3px solid white;
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+font-size:16px;
+cursor:pointer;
+}
